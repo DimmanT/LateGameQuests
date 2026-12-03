@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+<!-- ====== WORK GIVERS ======= -->
+  <WorkGiverDef>
+    <defName>LoGiQ_QuestResearch</defName>
+    <label>Do research</label>
+    <giverClass>WorkGiver_DoBill</giverClass>
+    <workType>Research</workType>
+	<priorityInType>95</priorityInType>
+    <verb>research at</verb>
+    <gerund>researching at</gerund>
+    <priorityInType>100</priorityInType>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <canBeDoneByMechs>false</canBeDoneByMechs>
+	<fixedBillGiverDefs>
+      <li>LoGiQ_InteractableConsoleR</li>
+	  <li>LoGiQ_SmallTerminalR</li>
+	  <li>LoGiQ_SimpleResearchBenchR</li>
+    </fixedBillGiverDefs>
+  </WorkGiverDef>
+  
+  <WorkGiverDef>
+    <defName>LoGiQ_QuestCraft</defName>
+    <label>Work at</label>
+    <giverClass>WorkGiver_DoBill</giverClass>
+    <workType>Crafting</workType>
+    <priorityInType>95</priorityInType>
+    <verb>work at</verb>
+    <gerund>working at</gerund>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <prioritizeSustains>true</prioritizeSustains>
+	<fixedBillGiverDefs>
+      <li>LoGiQ_TableMachiningR</li>
+    </fixedBillGiverDefs>
+  </WorkGiverDef>
+  
+
+<!-- ========================== -->
+<!-- ======= RECIPES ========== -->
+
+  <LoGiQ.Recipes.QuestRecipeDef>
+    <defName>LoGiQ_TestRecipe</defName>
+    <label>LoGiQ TestRecipe</label>
+    <description>LoGiQ TestRecipe</description>
+    <jobString>trysignals</jobString>
+	<completeSignals>
+		<li>ALISTER</li>
+		<li>BOOBA</li>
+	</completeSignals>
+	<workerClass>LoGiQ.Recipes.QuestRecipeWorker</workerClass>
+    <workAmount>40</workAmount>
+    <workSpeedStat>SmeltingSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Smelt</soundWorking>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ChunkSlagSteel</li>
+            <li>ChunkMechanoidSlag</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <specialProducts>
+      <li>Smelted</li>
+    </specialProducts>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>ChunkSlagSteel</li>
+        <li>ChunkMechanoidSlag</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <workSkill>Crafting</workSkill>
+	<recipeUsers><li>LoGiQ_TableMachiningR</li></recipeUsers>
+  </LoGiQ.Recipes.QuestRecipeDef>
+  
+  
+  <LoGiQ.Recipes.QuestRecipeDef Name="LoGiQ_QuestRecipeDef_BasicTMach" Abstract="True">
+	<jobString>disassemble</jobString>
+	<workerClass>LoGiQ.Recipes.QuestRecipeWorker</workerClass>
+	<workSpeedStat>WorkSpeedGlobal</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Smelt</soundWorking>
+	<recipeUsers><li>LoGiQ_TableMachiningR</li></recipeUsers>
+	<specialProducts><li>Smelted</li></specialProducts>
+  </LoGiQ.Recipes.QuestRecipeDef>
+  
+  <LoGiQ.Recipes.QuestRecipeDef ParentName="LoGiQ_QuestRecipeDef_BasicTMach">
+    <defName>LoGiQ_DefResearchCamp_DisasmFast</defName>
+    <label>Fast disassembling</label>
+    <description>Fast disassembling → small progress</description>
+	<completeSignals>
+		<li>AddSmallProgress</li>
+	</completeSignals>
+	<workAmount>1500</workAmount>
+	<skillRequirements>
+      <Crafting>6</Crafting>
+    </skillRequirements>
+  </LoGiQ.Recipes.QuestRecipeDef>
+  
+  <LoGiQ.Recipes.QuestRecipeDef ParentName="LoGiQ_QuestRecipeDef_BasicTMach">
+    <defName>LoGiQ_DefResearchCamp_DisasmAcc</defName>
+    <label>Accurate disassembling</label>
+    <description>Accurate disassembling → small progress + resources</description>
+	<completeSignals>
+		<li>AddSmallProgress</li>
+	</completeSignals>
+	<workAmount>2500</workAmount>
+	<products>
+      <ComponentIndustrial>1</ComponentIndustrial>
+	  <Plasteel>5</Plasteel>
+	  <Steel>15</Steel>
+    </products>
+	<skillRequirements>
+      <Crafting>12</Crafting>
+    </skillRequirements>
+  </LoGiQ.Recipes.QuestRecipeDef>
+  
+  <LoGiQ.Recipes.QuestRecipeDef ParentName="LoGiQ_QuestRecipeDef_BasicTMach">
+    <defName>LoGiQ_DefResearchCamp_MeltArmor</defName>
+    <label>Melting armor samples</label>
+    <description>Melting armor → medium progress</description>
+	<completeSignals>
+		<li>AddMediumProgress</li>
+	</completeSignals>
+	<workAmount>2400</workAmount>
+	<skillRequirements>
+      <Crafting>10</Crafting>
+    </skillRequirements>
+  </LoGiQ.Recipes.QuestRecipeDef>
+
+  <LoGiQ.Recipes.QuestRecipeDef ParentName="LoGiQ_QuestRecipeDef_BasicTMach">
+    <defName>LoGiQ_DefResearchCamp_Repear</defName>
+    <label>Repearing parts</label>
+    <description>Try repear parts → big progress</description>
+	<completeSignals>
+		<li>AddBigProgress</li>
+	</completeSignals>
+	<workAmount>3250</workAmount>
+	<skillRequirements>
+      <Crafting>15</Crafting>
+	  <Intellectual>6</Intellectual>
+    </skillRequirements>
+  </LoGiQ.Recipes.QuestRecipeDef>
+
+  <LoGiQ.Recipes.QuestRecipeDef Name="LoGiQ_QuestRecipeDef_BasicRBench" Abstract="True">
+	<jobString>research</jobString>
+	<workerClass>LoGiQ.Recipes.QuestRecipeWorker</workerClass>
+	<workSpeedStat>ResearchSpeed</workSpeedStat>
+    <effectWorking>Research</effectWorking>
+    <soundWorking>Recipe_Smelt</soundWorking>
+	<recipeUsers><li>LoGiQ_SimpleResearchBenchR</li></recipeUsers>
+	<specialProducts><li>Smelted</li></specialProducts>
+  </LoGiQ.Recipes.QuestRecipeDef>
+  
+  <LoGiQ.Recipes.QuestRecipeDef ParentName="LoGiQ_QuestRecipeDef_BasicRBench">
+    <defName>LoGiQ_DefResearchCamp_GenericResearch</defName>
+    <label>Research</label>
+    <description>Generic research → small progress</description>
+	<completeSignals>
+		<li>AddSmallProgress</li>
+	</completeSignals>
+	<workAmount>1900</workAmount>
+    <skillRequirements>
+      <Intellectual>6</Intellectual>
+    </skillRequirements>
+  </LoGiQ.Recipes.QuestRecipeDef>
+  
+  <LoGiQ.Recipes.QuestRecipeDef ParentName="LoGiQ_QuestRecipeDef_BasicRBench">
+    <defName>LoGiQ_DefResearchCamp_AnlzMaterials</defName>
+    <label>Analize material examples</label>
+    <description>Analize materials → small progress</description>
+	<completeSignals>
+		<li>AddSmallProgress</li>
+	</completeSignals>
+	<workAmount>1700</workAmount>
+    <skillRequirements>
+      <Intellectual>6</Intellectual>
+	  <Mining>4</Mining>
+    </skillRequirements>
+  </LoGiQ.Recipes.QuestRecipeDef>
+  
+  <LoGiQ.Recipes.QuestRecipeDef ParentName="LoGiQ_QuestRecipeDef_BasicRBench">
+    <defName>LoGiQ_DefResearchCamp_Modeling</defName>
+    <label>Virtual modeling</label>
+    <description>Modeling → medium progress</description>
+	<completeSignals>
+		<li>AddMediumProgress</li>
+	</completeSignals>
+	<workAmount>2400</workAmount>
+    <skillRequirements>
+      <Intellectual>11</Intellectual>
+    </skillRequirements>
+  </LoGiQ.Recipes.QuestRecipeDef>
+  
+  <LoGiQ.Recipes.QuestRecipeDef ParentName="LoGiQ_QuestRecipeDef_BasicRBench">
+    <defName>LoGiQ_DefResearchCamp_Drawing</defName>
+    <label>Making drawings</label>
+    <description>Making drawings → small progress</description>
+	<completeSignals>
+		<li>AddSmallProgress</li>
+	</completeSignals>
+	<workAmount>1600</workAmount>
+    <skillRequirements>
+      <Intellectual>3</Intellectual>
+	  <Artistic>8</Artistic>
+    </skillRequirements>
+  </LoGiQ.Recipes.QuestRecipeDef>
+  
+  <LoGiQ.Recipes.QuestRecipeDef ParentName="LoGiQ_QuestRecipeDef_BasicRBench">
+    <defName>LoGiQ_DefResearchCamp_AnlzDestruct</defName>
+    <label>Analize damage</label>
+    <description>Analize damage → small progress</description>
+	<completeSignals>
+		<li>AddSmallProgress</li>
+	</completeSignals>
+	<workAmount>1600</workAmount>
+	<skillRequirements>
+      <Intellectual>3</Intellectual>
+	  <Shooting>8</Shooting>
+    </skillRequirements>
+  </LoGiQ.Recipes.QuestRecipeDef>
+  
+  <LoGiQ.Recipes.QuestRecipeDef Name="LoGiQ_QuestRecipeDef_BasicTerm" Abstract="True">
+	<jobString>hack</jobString>
+	<workerClass>LoGiQ.Recipes.QuestRecipeWorker</workerClass>
+	<workSpeedStat>HackingSpeed</workSpeedStat>
+    <effectWorking>Research</effectWorking>
+    <soundWorking>Recipe_Smelt</soundWorking>
+	<recipeUsers><li>LoGiQ_SmallTerminalR</li></recipeUsers>
+	<specialProducts><li>Smelted</li></specialProducts>
+  </LoGiQ.Recipes.QuestRecipeDef>
+  
+  <LoGiQ.Recipes.QuestRecipeDef ParentName="LoGiQ_QuestRecipeDef_BasicTerm">
+    <defName>LoGiQ_DefResearchCamp_DecodeData</defName>
+    <label>Try decode data</label>
+    <description>Try decode data → small progress</description>
+	<completeSignals>
+		<li>AddSmallProgress</li>
+		<li>DataDecoded</li>
+	</completeSignals>
+	<workAmount>1750</workAmount>
+	<skillRequirements>
+      <Intellectual>7</Intellectual>
+    </skillRequirements>
+  </LoGiQ.Recipes.QuestRecipeDef>
+  
+  <LoGiQ.Recipes.QuestRecipeDef ParentName="LoGiQ_QuestRecipeDef_BasicTerm">
+    <defName>LoGiQ_DefResearchCamp_HackBlackBox</defName>
+    <label>Hack the black box</label>
+    <description>Hack the black box → increase x2 efficient of data decoding.</description>
+	<completeSignals>
+		<li>BlackBoxHacked</li>
+	</completeSignals>
+	<workAmount>3750</workAmount>
+	<skillRequirements>
+      <Intellectual>16</Intellectual>
+    </skillRequirements>
+  </LoGiQ.Recipes.QuestRecipeDef>
+    
+  <LoGiQ.Recipes.QuestRecipeDef Name="LoGiQ_QuestRecipeDef_BasicConsole" Abstract="True">
+    <jobString>communicate using console</jobString>
+	<workerClass>LoGiQ.Recipes.QuestRecipeWorker</workerClass>
+    <workSpeedStat>WorkSpeedGlobal</workSpeedStat>
+    <effectWorking>Research</effectWorking>
+    <soundWorking>Recipe_Smelt</soundWorking>
+    <specialProducts> <li>Smelted</li> </specialProducts>
+	<recipeUsers><li>LoGiQ_InteractableConsoleR</li></recipeUsers>
+  </LoGiQ.Recipes.QuestRecipeDef>
+  
+  <LoGiQ.Recipes.QuestRecipeDef ParentName="LoGiQ_QuestRecipeDef_BasicConsole">
+    <defName>LoGiQ_DefResearchCamp_SearchDB</defName>
+    <label>Search in databases</label>
+    <description>Search in databases → small progress</description>
+	<completeSignals>
+		<li>AddSmallProgress</li>
+	</completeSignals>
+    <workAmount>1500</workAmount>
+	<skillRequirements>
+      <Intellectual>6</Intellectual>
+	  <Social>2</Social>
+    </skillRequirements>
+  </LoGiQ.Recipes.QuestRecipeDef>
+  
+  <LoGiQ.Recipes.QuestRecipeDef ParentName="LoGiQ_QuestRecipeDef_BasicConsole">
+    <defName>LoGiQ_DefResearchCamp_Consult</defName>
+    <label>Online consultation</label>
+    <description>Online consultation → medium progress</description>
+	<completeSignals>
+		<li>AddMediumProgress</li>
+	</completeSignals>
+    <workAmount>1800</workAmount>
+	<skillRequirements>
+      <Intellectual>7</Intellectual>
+	  <Social>8</Social>
+    </skillRequirements>
+  </LoGiQ.Recipes.QuestRecipeDef>
+  
+  <LoGiQ.Recipes.QuestRecipeDef ParentName="LoGiQ_QuestRecipeDef_BasicConsole">
+    <defName>LoGiQ_DefResearchCamp_Council</defName>
+    <label>Call scientific council</label>
+    <description>Call council → big progress</description>
+	<completeSignals>
+		<li>AddBigProgress</li>
+	</completeSignals>
+    <workAmount>2100</workAmount>
+	<skillRequirements>
+      <Intellectual>8</Intellectual>
+	  <Social>13</Social>
+    </skillRequirements>
+  </LoGiQ.Recipes.QuestRecipeDef>
+  
+</Defs>
+<!-- ========================== -->

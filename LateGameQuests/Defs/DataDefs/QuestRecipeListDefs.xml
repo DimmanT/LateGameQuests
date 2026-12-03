@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+<!-- ======= ResearchCamp ======= -->
+
+<LoGiQ.Recipes.QuestRecipeListDef>
+  <defName>LoGiQ_ResearchCamp_RecipeList_Disasm</defName>
+  <recipes>
+	<li>LoGiQ_DefResearchCamp_DisasmFast</li>
+	<li>LoGiQ_DefResearchCamp_DisasmAcc</li>
+	<li>LoGiQ_DefResearchCamp_MeltArmor</li>
+	<li>LoGiQ_DefResearchCamp_Repear</li>
+  </recipes>
+</LoGiQ.Recipes.QuestRecipeListDef>
+
+<LoGiQ.Recipes.QuestRecipeListDef>
+  <defName>LoGiQ_ResearchCamp_RecipeList_Term</defName>
+  <recipes>
+	<li>LoGiQ_DefResearchCamp_DecodeData</li>
+	<li>LoGiQ_DefResearchCamp_HackBlackBox</li>
+<!-- 	<li>LoGiQ_DefResearchCamp_InspectLogs</li> -->
+<!--	<li>LoGiQ_DefResearchCamp_AnlzSensors</li> -->
+  </recipes>
+</LoGiQ.Recipes.QuestRecipeListDef>
+
+<LoGiQ.Recipes.QuestRecipeListDef>
+  <defName>LoGiQ_ResearchCamp_RecipeList_Bench</defName>
+  <recipes>
+	<li>LoGiQ_DefResearchCamp_GenericResearch</li>
+	<li>LoGiQ_DefResearchCamp_AnlzMaterials</li>
+	<li>LoGiQ_DefResearchCamp_Modeling</li>
+	<li>LoGiQ_DefResearchCamp_Drawing</li>
+  </recipes>
+</LoGiQ.Recipes.QuestRecipeListDef>
+
+<LoGiQ.Recipes.QuestRecipeListDef>
+  <defName>LoGiQ_ResearchCamp_RecipeList_Console</defName>
+  <recipes>
+	<li>LoGiQ_DefResearchCamp_SearchDB</li>
+	<li>LoGiQ_DefResearchCamp_Consult</li>
+	<li>LoGiQ_DefResearchCamp_Council</li>
+  </recipes>
+</LoGiQ.Recipes.QuestRecipeListDef>
+
+
+</Defs>
