@@ -41,45 +41,6 @@
 
 <!-- ========================== -->
 <!-- ======= RECIPES ========== -->
-
-  <LoGiQ.Recipes.QuestRecipeDef>
-    <defName>LoGiQ_TestRecipe</defName>
-    <label>LoGiQ TestRecipe</label>
-    <description>LoGiQ TestRecipe</description>
-    <jobString>trysignals</jobString>
-	<completeSignals>
-		<li>ALISTER</li>
-		<li>BOOBA</li>
-	</completeSignals>
-	<workerClass>LoGiQ.Recipes.QuestRecipeWorker</workerClass>
-    <workAmount>40</workAmount>
-    <workSpeedStat>SmeltingSpeed</workSpeedStat>
-    <effectWorking>Smelt</effectWorking>
-    <soundWorking>Recipe_Smelt</soundWorking>
-    <ingredients>
-      <li>
-        <filter>
-          <thingDefs>
-            <li>ChunkSlagSteel</li>
-            <li>ChunkMechanoidSlag</li>
-          </thingDefs>
-        </filter>
-        <count>1</count>
-      </li>
-    </ingredients>
-    <specialProducts>
-      <li>Smelted</li>
-    </specialProducts>
-    <fixedIngredientFilter>
-      <thingDefs>
-        <li>ChunkSlagSteel</li>
-        <li>ChunkMechanoidSlag</li>
-      </thingDefs>
-    </fixedIngredientFilter>
-    <workSkill>Crafting</workSkill>
-	<recipeUsers><li>LoGiQ_TableMachiningR</li></recipeUsers>
-  </LoGiQ.Recipes.QuestRecipeDef>
-  
   
   <LoGiQ.Recipes.QuestRecipeDef Name="LoGiQ_QuestRecipeDef_BasicTMach" Abstract="True">
 	<jobString>disassemble</jobString>

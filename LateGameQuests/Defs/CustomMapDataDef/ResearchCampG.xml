@@ -6,7 +6,7 @@
     <description>Group of scientists are researching ancient APC</description>
     <size>(20, 1, 20)</size>
     <commonality>1</commonality>
-	<tags><li>LoGiQ_ResearchCampRoot</li></tags>
+	<tags><li>LoGiQ_ResearchCampRootA</li></tags>
 	<customThings>
         <li Class="LoGiQ.QuestBuildings.WorkTableThingData">
           <def>LoGiQ_TableMachiningR</def>

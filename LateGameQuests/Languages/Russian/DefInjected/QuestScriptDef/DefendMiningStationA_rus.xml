@@ -41,6 +41,5 @@
 <LoGiQ_DefendMiningStationA.root.nodes.OverdrivedForProduction.node.nodes.Letter.label.slateRef>Перегрузка прошла успешно!</LoGiQ_DefendMiningStationA.root.nodes.OverdrivedForProduction.node.nodes.Letter.label.slateRef>
 <LoGiQ_DefendMiningStationA.root.nodes.OverdrivedForProduction.node.nodes.Letter.text.slateRef>Выход продукции увеличен. Излишек можно оставить себе.</LoGiQ_DefendMiningStationA.root.nodes.OverdrivedForProduction.node.nodes.Letter.text.slateRef>
 <LoGiQ_DefendMiningStationA.root.nodes.ProductionReady.node.nodes.Message.text.slateRef>добыча завершена, перенесите продукцию в транспортную капсулу</LoGiQ_DefendMiningStationA.root.nodes.ProductionReady.node.nodes.Message.text.slateRef>
-<LoGiQ_DefendMiningStationA.root.nodes.ProductionReady.node.nodes.Progress.progressMessage.slateRef>загружено</LoGiQ_DefendMiningStationA.root.nodes.ProductionReady.node.nodes.Progress.progressMessage.slateRef>
 
 </LanguageData>

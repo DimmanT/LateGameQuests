@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+<!-- ====== WORK GIVERS ======= -->
+  <LoGiQ_QuestResearch.label>Исследовать</LoGiQ_QuestResearch.label>
+  <LoGiQ_QuestResearch.verb>Исследовать</LoGiQ_QuestResearch.verb>
+  <LoGiQ_QuestResearch.gerund>Исследовать</LoGiQ_QuestResearch.gerund>
+
+  <LoGiQ_QuestCraft.label>Работать</LoGiQ_QuestCraft.label>
+  <LoGiQ_QuestCraft.verb>Работать</LoGiQ_QuestCraft.verb>
+  <LoGiQ_QuestCraft.gerund>Работать</LoGiQ_QuestCraft.gerund>
+
+<!-- ========================== -->  
+</LanguageData>

@@ -40,7 +40,7 @@ namespace LoGiQ.QuestBuildings
         public override Thing SpawnThing(Map map, Quest quest, out List<Thing> things, IntVec3? centre = null, bool load = false, CustomMapDataDef def = null, Func<ThingDef, bool, ThingDef> getDef = null, Rot4? rot = null)
         {
             var t = base.SpawnThing(map,quest,out things,centre,load,def,getDef,rot);
-            Log.Message($"WorkTableThingData->{t}");
+            //Log.Message($"WorkTableThingData->{t}");
             if(t != null)
             {
                 WorkTable w = (WorkTable)t;

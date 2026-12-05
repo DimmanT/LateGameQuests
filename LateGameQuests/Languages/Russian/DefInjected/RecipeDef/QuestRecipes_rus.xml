@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+<!-- ======= RECIPES ========== -->
+ 
+    <LoGiQ_DefResearchCamp_DisasmFast.label>Быстрая разборка</LoGiQ_DefResearchCamp_DisasmFast.label>
+    <LoGiQ_DefResearchCamp_DisasmFast.description>Выполнить быструю разборку → небольшой прогресс</LoGiQ_DefResearchCamp_DisasmFast.description>
+	<LoGiQ_DefResearchCamp_DisasmFast.jobString>Заниматься разбором</LoGiQ_DefResearchCamp_DisasmFast.jobString>
+
+    <LoGiQ_DefResearchCamp_DisasmAcc.label>Аккуратная разборка</LoGiQ_DefResearchCamp_DisasmAcc.label>
+    <LoGiQ_DefResearchCamp_DisasmAcc.description>Выполнить аккуратную разборку → небольшой прогресс + ресурсы</LoGiQ_DefResearchCamp_DisasmAcc.description>
+	<LoGiQ_DefResearchCamp_DisasmAcc.jobString>Заниматься разбором</LoGiQ_DefResearchCamp_DisasmAcc.jobString>
+  
+    <LoGiQ_DefResearchCamp_MeltArmor.label>Плавка образцов брони</LoGiQ_DefResearchCamp_MeltArmor.label>
+    <LoGiQ_DefResearchCamp_MeltArmor.description>Расплавить броню и проанализировать результат → средний прогресс</LoGiQ_DefResearchCamp_MeltArmor.description>
+	<LoGiQ_DefResearchCamp_MeltArmor.jobString>Плавить броню</LoGiQ_DefResearchCamp_MeltArmor.jobString>
+
+    <LoGiQ_DefResearchCamp_Repear.label>Восстановление частей механизмов</LoGiQ_DefResearchCamp_Repear.label>
+    <LoGiQ_DefResearchCamp_Repear.description>Попытка восстановить сломанные части → большой прогресс</LoGiQ_DefResearchCamp_Repear.description>
+	<LoGiQ_DefResearchCamp_Repear.jobString>Попытаться отремонтировать</LoGiQ_DefResearchCamp_Repear.jobString>
+
+    <LoGiQ_DefResearchCamp_GenericResearch.label>Исследовать</LoGiQ_DefResearchCamp_GenericResearch.label>
+    <LoGiQ_DefResearchCamp_GenericResearch.description>Провести исследования → небольшой прогресс</LoGiQ_DefResearchCamp_GenericResearch.description>
+	<LoGiQ_DefResearchCamp_GenericResearch.jobString>Исследовать</LoGiQ_DefResearchCamp_GenericResearch.jobString>
+
+    <LoGiQ_DefResearchCamp_AnlzMaterials.label>Анализировать образцы материалов</LoGiQ_DefResearchCamp_AnlzMaterials.label>
+    <LoGiQ_DefResearchCamp_AnlzMaterials.description>Проанализировать образцы материалов → небольшой прогресс</LoGiQ_DefResearchCamp_AnlzMaterials.description>
+	<LoGiQ_DefResearchCamp_AnlzMaterials.jobString>Анализировать материалы</LoGiQ_DefResearchCamp_AnlzMaterials.jobString>
+  
+    <LoGiQ_DefResearchCamp_Modeling.label>Виртуальное моделирование</LoGiQ_DefResearchCamp_Modeling.label>
+    <LoGiQ_DefResearchCamp_Modeling.description>Выполнить моделирование процессов → средний прогресс</LoGiQ_DefResearchCamp_Modeling.description>
+	<LoGiQ_DefResearchCamp_Modeling.jobString>Моделировать процессы</LoGiQ_DefResearchCamp_Modeling.jobString>
+  
+    <LoGiQ_DefResearchCamp_Drawing.label>Делать чертежи</LoGiQ_DefResearchCamp_Drawing.label>
+    <LoGiQ_DefResearchCamp_Drawing.description>Нарисовать чертежи → небольшой прогресс</LoGiQ_DefResearchCamp_Drawing.description>
+	<LoGiQ_DefResearchCamp_Drawing.jobString>Делать чертежи</LoGiQ_DefResearchCamp_Drawing.jobString>
+
+    <LoGiQ_DefResearchCamp_AnlzDestruct.label>Анализировать повреждения</LoGiQ_DefResearchCamp_AnlzDestruct.label>
+    <LoGiQ_DefResearchCamp_AnlzDestruct.description>Провести анализ повреждений → небольшой прогресс</LoGiQ_DefResearchCamp_AnlzDestruct.description>
+	<LoGiQ_DefResearchCamp_AnlzDestruct.jobString>Изучать повреждения</LoGiQ_DefResearchCamp_AnlzDestruct.jobString>
+    
+    <LoGiQ_DefResearchCamp_DecodeData.label>Расшифровать данные</LoGiQ_DefResearchCamp_DecodeData.label>
+    <LoGiQ_DefResearchCamp_DecodeData.description>Расшифровать данные сенсоров и подсистем → небольшой прогресс</LoGiQ_DefResearchCamp_DecodeData.description>
+	<LoGiQ_DefResearchCamp_DecodeData.jobString>Расшифровать данные</LoGiQ_DefResearchCamp_DecodeData.jobString>
+
+    <LoGiQ_DefResearchCamp_HackBlackBox.label>Взломать черный ящик</LoGiQ_DefResearchCamp_HackBlackBox.label>
+    <LoGiQ_DefResearchCamp_HackBlackBox.description>Взломать черный ящик → увеличить x2 эффективность задания на расшифровку данных.</LoGiQ_DefResearchCamp_HackBlackBox.description>
+	<LoGiQ_DefResearchCamp_HackBlackBox.jobString>Взломать черный ящик</LoGiQ_DefResearchCamp_HackBlackBox.jobString>
+    
+    <LoGiQ_DefResearchCamp_SearchDB.label>Искать в базах данных</LoGiQ_DefResearchCamp_SearchDB.label>
+    <LoGiQ_DefResearchCamp_SearchDB.description>Провести поиск информации в доступных базах данных → небольшой прогресс</LoGiQ_DefResearchCamp_SearchDB.description>
+	<LoGiQ_DefResearchCamp_SearchDB.jobString>Искать в базах данных</LoGiQ_DefResearchCamp_SearchDB.jobString>
+  
+    <LoGiQ_DefResearchCamp_Consult.label>Получить онлайн консультацию</LoGiQ_DefResearchCamp_Consult.label>
+    <LoGiQ_DefResearchCamp_Consult.description>Проконсультироваться онлайн со специалистами → средний прогресс</LoGiQ_DefResearchCamp_Consult.description>
+	<LoGiQ_DefResearchCamp_Consult.jobString>Проконсультироваться</LoGiQ_DefResearchCamp_Consult.jobString>
+  
+    <LoGiQ_DefResearchCamp_Council.label>Созвать научную конференцию</LoGiQ_DefResearchCamp_Council.label>
+    <LoGiQ_DefResearchCamp_Council.description>Созвать научную конференцию → большой прогресс</LoGiQ_DefResearchCamp_Council.description>
+	<LoGiQ_DefResearchCamp_Council.jobString>Созвать научную конференцию</LoGiQ_DefResearchCamp_Council.jobString>
+  
+<!-- ========================== -->
+</LanguageData>

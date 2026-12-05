@@ -6,7 +6,7 @@
     <description>reseearch group investigating wreck of ancient tank</description>
     <size>(22, 1, 22)</size>
     <commonality>1</commonality>
-	<tags><li>LoGiQ_ResearchCampRoot</li></tags>
+	<tags><li>LoGiQ_ResearchCampRootA</li></tags>
     <customThings>
 	  <li Class="LoGiQ.QuestBuildings.WorkTableThingData">
         <def>LoGiQ_TableMachiningR</def>

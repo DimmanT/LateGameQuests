@@ -21,5 +21,14 @@
     <RoomMarker.label>план помещения</RoomMarker.label>
     <RoomMarker.description>Отмечает место, где вы собираетесь построить помещение. После размещения нельзя передвинуть.</RoomMarker.description>
 
+    <LoGiQ_InteractableConsoleR.label>Консоль связи и управления</LoGiQ_InteractableConsoleR.label>
+    <LoGiQ_InteractableConsoleR.description>Консоль для взаимодействия, связи и управления.</LoGiQ_InteractableConsoleR.description>
+    <LoGiQ_TableMachiningR.label>Станок для демонтажа.</LoGiQ_TableMachiningR.label>
+    <LoGiQ_TableMachiningR.description>Позволяет разбирать механические и электронные компоненты сложных систем для исследования их предназначения.</LoGiQ_TableMachiningR.description>
+    <LoGiQ_SmallTerminalR.label>Терминал</LoGiQ_SmallTerminalR.label>
+    <LoGiQ_SmallTerminalR.description>Небольшой, быстроразвертываемый терминал для подключения к различным информационным системам.</LoGiQ_SmallTerminalR.description>
+    <LoGiQ_SimpleResearchBenchR.label>Стол для исследований</LoGiQ_SimpleResearchBenchR.label>
+    <LoGiQ_SimpleResearchBenchR.description>На этим столе лежат несколько приборов для детального анализа оборудования и материалов, а также чертежные приспособления.</LoGiQ_SimpleResearchBenchR.description>
+
 
 </LanguageData>

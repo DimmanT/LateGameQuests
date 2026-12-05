@@ -15,6 +15,7 @@ namespace LoGiQ.Recipes
     //this class allow to unite some recipes into list
     public class QuestRecipeListDef : Def
     {
+        [NoTranslate]
         public List<string> recipes = new List<string> { };
     }
 
