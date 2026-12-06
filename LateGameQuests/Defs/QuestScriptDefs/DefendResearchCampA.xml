@@ -59,7 +59,7 @@
 		</li>
 		<li Class="QuestNode_GetRandomInRangeInt">
           <storeAs>siteDistance</storeAs>
-          <range>17~30</range>
+          <range>15~18</range>
         </li>
 		<li Class="QuestNode_Set">
 		  <name>arriveDeadline</name>
@@ -87,7 +87,7 @@
           <enableBlack>True</enableBlack>
           <storeAs>site</storeAs>
           <!-- <overrideFaction>$askerFaction</overrideFaction> -->
-          <distance>17~30</distance> <!-- CQF does not allow to set this parameter via Slate mechanism -->
+          <distance>15~18</distance> <!-- CQF does not allow to set this parameter via Slate mechanism -->
           <blacklist>
             <li>CQF_Undercave</li>
             <li>Underground</li>
@@ -141,25 +141,32 @@
           <outSignalComplete>ReadyForAttack</outSignalComplete>
           <expiryInfoPart TKey="InfoPartReadyForAttack">$enemyFaction preparing for attack {0}</expiryInfoPart>
           <expiryInfoPartTip TKey="InfoPartTipReadyForAttack">$enemyFaction preparing  for attack {0}</expiryInfoPartTip>
-          <delayTicks>$($arriveDeadline + 30000)</delayTicks>
+          <delayTicks>$($arriveDeadline + 20000)</delayTicks>
           <isQuestTimeout>false</isQuestTimeout>
-		  <!-- see SurvayScanner --> 
-		  <node Class="RimWorld.QuestGen.QuestNode_SubScript">
-			  <def>Util_RaidSiteComplex</def>
-			  <!-- <prefix>raid</prefix> -->
-			  <!-- <allowNonPrefixedLookup>true</allowNonPrefixedLookup> -->
-			  <parms>
-				<points>$(0.85*$points)</points>
-				<inSignal>ReadyForAttack</inSignal>
-				<siteToRaid>$site</siteToRaid>
-				<customLetterLabel TKey="LetterLabelAttack">Raiders attack!</customLetterLabel>
-				<customLetterText  TKey="LetterTextAttack">[enemyFaction_pawnsPlural] completed their preparations and began the assault.</customLetterText>
-				<arrivalMode>EdgeWalkIn</arrivalMode>
-				<canTimeoutOrFlee>true</canTimeoutOrFlee>
-				<inSignalLeave>EndRaid</inSignalLeave>
-			  </parms>
-			</node>
         </li>
+		<li Class="RimWorld.QuestGen.QuestNode_Delay">
+		  <inSignalEnable>ReadyForAttack</inSignalEnable>
+          <inSignalDisable>site.Destroyed</inSignalDisable>
+          <outSignalComplete>ReadyForAttack</outSignalComplete>
+          <expiryInfoPart TKey="InfoPartReadyForAttack">Next wave of $enemyFaction preparing for attack {0}</expiryInfoPart>
+          <expiryInfoPartTip TKey="InfoPartTipReadyForAttack">Next wave of $enemyFaction preparing for attack {0}</expiryInfoPartTip>
+          <delayTicks>60000</delayTicks>
+          <isQuestTimeout>false</isQuestTimeout>
+		  <reactivatable>true</reactivatable>
+        </li>
+		<li Class="RimWorld.QuestGen.QuestNode_SubScript">
+		  <def>Util_RaidSiteComplex</def>
+		  <parms>
+			<points>$(0.90*$points)</points>
+			<inSignal>ReadyForAttack</inSignal>
+			<siteToRaid>$site</siteToRaid>
+			<customLetterLabel TKey="LetterLabelAttack">Raiders attack!</customLetterLabel>
+			<customLetterText  TKey="LetterTextAttack">[enemyFaction_pawnsPlural] completed their preparations and began the assault.</customLetterText>
+			<arrivalMode>EdgeWalkIn</arrivalMode>
+			<canTimeoutOrFlee>true</canTimeoutOrFlee>
+			<inSignalLeave>EndRaid</inSignalLeave>
+		  </parms>
+		</li>
 		<!-- . . . . . . . . . . . . . . . . . . . . . . . . -->
 		<!-- . . . . . . . PROGRESSING . . . . . . . . . . . -->
 		<li Class="QuestNode_Set">
@@ -317,7 +324,7 @@
       <rulesStrings>
         <li>questDescription -&gt; Research group of [askerFaction_name] tries to investigate ancient war machine wreck. It has good state and is of scientific interest. But the leader of [askerFaction_name] can not defend them right now, and requesting yout help. \n\n[questNotation]</li>
 		<li>questDescription -&gt; Leader of [askerFaction_name] requesting your help in protecting the science expedition. They found a well preserved wreck of ancient machine, that can be helps in researching impressive technologies of ancients. But that region is unsafe and researches needs a professional guard.\n\n[questNotation]</li>
-		<li>questNotation -&gt;  Move to research camp location and protect the researchers of [askerFaction_name], until they finish the work. Your engineers and scientists may be usefull to speed up the process. Pay an attention, that if you go away from camp you left scientist defenseless and contract will be terminated.</li>
+		<li>questNotation -&gt;  Move to research camp location and protect the researchers of [askerFaction_name], until they finish the work. Your engineers and scientists may be usefull to speed up the process. Pay an attention, that if you go away from camp you left scientist defenseless and contract will be terminated.\n\nTip: to start working, assign tasks on the research tables.</li>
       </rulesStrings>
       <rulesFiles />
       <rulesRaw IsNull="True" />

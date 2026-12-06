@@ -40,26 +40,26 @@ namespace LoGiQ.Recipes
             var curjob = billDoer.CurJob;
             if (curjob != null)
             {
-                Log.Message($"targetA of job ${curjob.targetA}");
+                //Log.Message($"targetA of job ${curjob.targetA}");
                 if (curjob.targetA !=null && curjob.targetA.Thing is QuestBuildings.WorkTable)
                     newTags = curjob.targetA.Thing.questTags;
 
-                foreach (var newTag in newTags)
-                    Log.Message($"QUEST NEWTAG ${newTag}");
+                //foreach (var newTag in newTags)
+                //    Log.Message($"QUEST NEWTAG ${newTag}");
             }
 
             //Not a WorkTable:
-            Log.Message($"Map of pawn ${billDoer.Map}");
+            //Log.Message($"Map of pawn ${billDoer.Map}");
             if (newTags.NullOrEmpty() && billDoer.Map != null && billDoer.Map.Parent != null)
             {
                 var questTags = billDoer.Map.Parent.questTags;
                 
                 foreach (var tag in questTags)
                 {
-                    Log.Message($"QUEST TAG ${tag}");
+                    //Log.Message($"QUEST TAG ${tag}");
                     string newTag = tag.Remove(tag.IndexOf('.'));
                     newTags.Append(newTag);
-                    Log.Message($"QUEST NEWTAG ${newTag}");
+                    //Log.Message($"QUEST NEWTAG ${newTag}");
                 }
             }
 
